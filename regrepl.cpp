@@ -547,7 +547,7 @@ MainDlgProc(HWND hWnd, UINT uMsg, WPARAM wParam, LPARAM /*lParam*/)
 	case IDHELP:
 	  {
 	    MessageBox(hWnd,
-		       "Replace Registry Values Tool. Freeware by Olof "
+		       "Replace Registry Values Tool. MIT-licensed software by Olof "
 		       "Lagerkvist 1998-2007.\r\n"
 		       "http://www.ltr-data.se      olof@ltr-data.se\r\n"
 		       "\n"
@@ -725,7 +725,7 @@ WinMain(HINSTANCE hInst, HINSTANCE, LPSTR lpCmdLine, int)
   if (*lpCmdLine != 0)
     {
       MessageBox(NULL,
-		 "Replace Registry Values Tool. Freeware by "
+		 "Replace Registry Values Tool. MIT-licensed software by "
 		 "Olof Lagerkvist 1998-2007.\r\nhttp://www.ltr-data.se"
 		 "\r\n\nFor information about this program, "
 		 "including usage and redistribution rights, "

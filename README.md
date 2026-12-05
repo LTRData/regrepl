@@ -45,6 +45,6 @@ The makefile selects `CPU` from `_BUILDARCH`, falling back to `i386`, and writes
 
 The `install` target contains a maintainer-specific `P:\utils` destination.
 
-## Original documentation and terms
+## License and history
 
-By Olof Lagerkvist. See [regrepl.txt](regrepl.txt) for the original background and distribution notice, which permits free copying/distribution, prohibits modification and requires the executable and text file to be distributed together. That historical notice is retained unchanged.
+Copyright (c) 1998–2007 Olof Lagerkvist. This repository is licensed under the [MIT License](LICENSE), superseding the earlier freeware distribution restrictions. See [regrepl.txt](regrepl.txt) for the historical background. External dependencies retain their own license terms.
