@@ -4,6 +4,10 @@ A Windows GUI utility for recursively replacing text in registry value data unde
 
 This is a historical native C++ application. The original documentation dates from 1998–2007 and describes Windows 3.1x with Win32s, Windows 95 and Windows NT; those statements are preserved in [regrepl.txt](regrepl.txt). They are not a current Windows compatibility matrix. The repository contains the source, dialog resources and an NMAKE build file.
 
+**Legacy application.** regrepl has significant limitations on modern Windows, including legacy ANSI text handling, fixed-size buffers, no explicit 32-bit/64-bit registry-view selection and immediate recursive modification without preview or undo. It is retained for historical use and maintenance, not recommended as a general modern registry migration or replacement tool.
+
+Development guidance: [AGENTS.md](AGENTS.md), [BUILD.md](BUILD.md), [CONTRIBUTING.md](CONTRIBUTING.md), [ARCHITECTURE.md](ARCHITECTURE.md).
+
 ## Usage
 
 Start `regrepl.exe` without arguments. It does not accept command-line parameters for performing replacements; supplying an argument such as `/?` displays an information dialog.
