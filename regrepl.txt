@@ -1,12 +1,13 @@
-REGREPL.EXE -- Freeware by Olof Lagerkvist 1998-2007.
+REGREPL.EXE -- Copyright (c) 1998-2007 Olof Lagerkvist.
 http://www.ltr-data.se
 
-This software may be copied or distributed free but must not be changed. The
-files REGREPL.EXE and REGREPL.TXT must be distributed together. Note! My
-programs are not tested in all possible environments under all possible
-circumstances. The author is not responsible for actions caused by the programs
-on the machines they are used. If you have any suggestions or other comments,
-please send me an e-mail!
+This software is licensed under the MIT License. The earlier freeware
+restrictions on modification and redistribution are superseded. See LICENSE
+for the full license text; include the copyright and permission notice in
+copies or substantial portions of the software.
+
+The following usage and compatibility information is historical.
+If you have any suggestions or other comments, please send me an e-mail!
 
 You can get syntax help for all programs I have written, including window based,
 by typing /? as first switch.
